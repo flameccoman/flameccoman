@@ -1,11 +1,17 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Sansation&pause=1000&color=782D7C&width=435&lines=hi!+I'm+flam!;I'm+a+teenager+enjoying+his+life;I'm+a(n)+(in)sane++Yume+2kki+fan;check+out+my+website...;sign+my+guest+book...;or+else...+%2Fsilly;I+prefer+to+use+tonetags;so..+I+dunno%3F;Uhh...+What+else%3F;oh%2C+yeah.;I+remember+now!)](https://git.io/typing-svg)
 
-<img width="99" height="57" alt="Image" src="https://github.com/user-attachments/assets/240a02f9-d911-4839-9447-897e69e666d8" /> <img width="99" height="57" alt="Image" src="https://github.com/user-attachments/assets/7930130a-3df6-4d49-a37d-dac4b9d7502c" />
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=flameccoman&label=Flameccomanlings%20&color=894281&style=flat" alt="flameccoman" /> </p>
+<img width="99" height="59" alt="tumblr_c37378226cf54327ed454523d206d1b6_3cf4ea06_100" src="https://github.com/user-attachments/assets/c8defeca-282a-40ca-84a2-a53d59ac97ad" /> <img width="99" height="57" alt="tumblr_1518dbbb1ef4442e9998ab2692e7661d_a6bc3c38_100" src="https://github.com/user-attachments/assets/c6f9a675-dc62-4238-a3a6-6023cdc8fe1b" /> <img width="99" height="56" alt="tumblr_58e0e99c0eb4255d62e2891ccf840be8_b46e5830_100" src="https://github.com/user-attachments/assets/5181d353-3391-43b2-9786-86add466e5d2" />
+
+
+
+
 
 <h3 align="left"></h3>
 <p align="left">
 </p>
+
+<img width="492" height="357" alt="dadsas" src="https://github.com/user-attachments/assets/df9b6aac-88f9-4190-af55-33db48ba9c65" />
+
  
 [Ata](https://flameccoman.atabook.org/) - [My own website](https://flameccoman.neocities.org/)
 
